@@ -44,3 +44,11 @@ the pythonic way:
 	on *how* to accomplish something specific are provided. This is
 	especially important for the simpler cases, in which one clear way is
 	shown.
+
+
+## Performance
+
+An often raised issue is performance. zfit does not aim to _outperform_ other libraries. It aims to be:
+ - scalable with computing resources: run on multiple cpus, multiple nodes, GPUs
+ - scalable with data: a constantish weak scaling is expected with increasing amount of data/normalization
+ - order of magnitude in speed should be as other libraries and there should be _no significant performance penalty_ when using zfit compared to other libraries.
