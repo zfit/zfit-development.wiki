@@ -3,7 +3,7 @@ zfit follows the major.minor.patch strategy. 1.0 should be considered stable, la
 ## Release steps:
 - update contributers and authors
 
-- adjust changelog
+- adjust changelog titles
 - adjust right documentation link in readme by replacing the version in 'stable documentation' link with the new version
 - update conda-forge recipe if needed
 - push a tag with the exact release version only "major.minor.patch" such as "0.5.1". This triggers the CD.
