@@ -6,6 +6,5 @@ zfit follows the major.minor.patch strategy. 1.0 should be considered stable, la
 - adjust changelog titles
 - check that docs build in readthedocs/local
 - update conda-forge recipe if needed
-- push a tag with the exact release version only "major.minor.patch" such as "0.5.1". This triggers the CD.
+- create a new github release with a tag of the exact release version, i.e. "major.minor.patch" such as "0.5.1". This triggers the CD.
 - check if the Github Action build succeeded.
-- make the github release
