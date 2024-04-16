@@ -8,10 +8,10 @@ zfit follows the major.minor.patch strategy. 1.0 should be considered stable, la
 - create a new github release with a tag of the exact release version, i.e. "major.minor.patch" such as "0.5.1". This triggers the CD.
 - check if the Github Action build succeeded and the cd sucessfully runs the deploy stage
 - update [conda-forge](https://github.com/conda-forge/zfit-feedstock) recipe if needed, a PR will automatically be created (usually within a day of the GH release). Just change things there
-- create a Spack update
+- create a Spack update (for instructions, see below)
 
 
-## Spack update
+### Spack update
 
 To update the spack version, fork & clone the spack repository. Edit the [zfit](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/py-zfit/package.py#L23), called py-zfit, file and add the new version. To do this:
 - activate spack with `source spack/shape/spack/setup-env.sh`
@@ -50,4 +50,5 @@ To update the spack version, fork & clone the spack repository. Edit the [zfit](
   ```
 - copy these lines into the package.py file
 - update other dependencies. In short, `@when` refers to the zfit version, with `"0.20.1:0.20"` meaning "from 0.20.1 (inclusive) to 0.20.x (inclusive), i.e. anything with 0.20.1 up to 0.20.ANY will have this requirement
+- run `spack style --fix` to invoke the formatter
 - push and make a PR. Maybe link to the changed requirements or release notes for a quicker review.
